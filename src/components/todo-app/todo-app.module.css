@@ -1,0 +1,96 @@
+.container {
+  width: min(90%, 480px);
+  margin: 40px auto;
+  padding: 28px;
+  background-color: var(--slate-950);
+  border-radius: 16px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.28);
+}
+
+.title {
+  margin-top: 0;
+  margin-bottom: 22px;
+  text-align: center;
+  font-size: 28px;
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.input {
+  flex: 1;
+  padding: 10px;
+  border: 0;
+  border-radius: 10px;
+  outline: 2px solid transparent;
+}
+
+.input:focus {
+  outline-color: var(--olive-200);
+}
+
+.button {
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  color: var(--slate-950);
+  font-weight: 600;
+  background-color: var(--olive-200);
+}
+
+.button:hover {
+  filter: brightness(0.9);
+}
+
+.deleteButton {
+  color: white;
+  background-color: var(--rose-700);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+
+.todo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  background-color: var(--slate-900);
+  border-radius: 10px;
+}
+
+.todoText {
+  flex: 1;
+  cursor: pointer;
+  word-break: break-word;
+}
+
+.todoText:hover {
+  color: white;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.empty {
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .controls,
+  .todo {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
